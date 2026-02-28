@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Lista de Tarefas</h1>
+    <p class="subtitulo">To-Do em JavaScript puro com LocalStorage</p>
+  </header>
+
+  <main>
+    <form id="form-nova-tarefa" aria-label="Adicionar nova tarefa">
+      <label for="nova-tarefa">Nova tarefa</label>
+      <div class="form-row">
+        <input type="text" id="nova-tarefa" name="nova-tarefa" placeholder="Digite a tarefa..." autocomplete="off">
+        <button type="submit">Adicionar</button>
+      </div>
+    </form>
+
+    <p id="contador" class="contador" aria-live="polite"></p>
+
+    <ul id="lista-tarefas" class="lista-tarefas" aria-label="Lista de tarefas"></ul>
+
+    <div class="acoes-extras">
+      <button type="button" id="btn-limpar-concluidas">Limpar concluídas</button>
+    </div>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer>
+    <p>Feito por Uarlen Almeida Lopes — <span id="ano"></span></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

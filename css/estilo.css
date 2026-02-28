@@ -1,0 +1,264 @@
+/* Reset e base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+}
+
+/* Container centralizado */
+main {
+  width: 100%;
+  max-width: 32rem;
+  background: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.subtitulo {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Formulário */
+#form-nova-tarefa {
+  margin-bottom: 1rem;
+}
+
+#form-nova-tarefa label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+#nova-tarefa {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.35rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#nova-tarefa:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+#form-nova-tarefa button[type="submit"] {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 0.35rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+#form-nova-tarefa button[type="submit"]:hover {
+  background: #1d4ed8;
+}
+
+#form-nova-tarefa button[type="submit"]:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.4);
+}
+
+#form-nova-tarefa button[type="submit"]:active {
+  transform: scale(0.98);
+}
+
+/* Contador */
+.contador {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Lista de tarefas */
+.lista-tarefas {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.tarefa-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 0.35rem;
+  background: #f9fafb;
+  border-radius: 0.35rem;
+  border: 1px solid #e5e7eb;
+  transition: background 0.2s;
+}
+
+.tarefa-item:hover {
+  background: #f3f4f6;
+}
+
+.tarefa-item.concluida .tarefa-texto {
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.tarefa-texto {
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn-toggle,
+.btn-remover {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-toggle {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.btn-toggle:hover,
+.btn-toggle:focus {
+  background: #c7d2fe;
+}
+
+.btn-toggle:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(55, 48, 163, 0.3);
+}
+
+.btn-remover {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.btn-remover:hover,
+.btn-remover:focus {
+  background: #fecaca;
+}
+
+.btn-remover:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(153, 27, 27, 0.3);
+}
+
+/* Ações extras */
+.acoes-extras {
+  margin-bottom: 1rem;
+}
+
+#btn-limpar-concluidas {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.35rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+#btn-limpar-concluidas:hover,
+#btn-limpar-concluidas:focus {
+  background: #e5e7eb;
+  border-color: #d1d5db;
+}
+
+#btn-limpar-concluidas:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(107, 114, 128, 0.3);
+}
+
+/* Mensagem de status */
+.status {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #059669;
+  min-height: 1.25rem;
+}
+
+/* Footer */
+footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Responsivo: celular */
+@media (max-width: 480px) {
+  body {
+    padding: 0.75rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  #form-nova-tarefa button[type="submit"] {
+    width: 100%;
+  }
+
+  .tarefa-item {
+    flex-wrap: wrap;
+  }
+
+  .btn-remover {
+    margin-left: auto;
+  }
+}
